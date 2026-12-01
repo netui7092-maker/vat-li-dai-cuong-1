@@ -1,3 +1,5 @@
+Bạn có thể sao chép toàn bộ đoạn mã dưới đây vào các trình hỗ trợ Mermaid (như Mermaid Live Editor, Notion, Obsidian, GitHub) để hiển thị sơ đồ dạng cây trực quan.
+
 flowchart TD
     ROOT["<b>VẬT LÝ ĐẠI CƯƠNG (CHƯƠNG 5 – 11)</b><br/>Hệ thống công thức & Ký hiệu trọng tâm"]
 
